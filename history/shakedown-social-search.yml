@@ -1,7 +1,7 @@
 url: https://shakedown.social/api/v2/search?q=%23phish&limit=1
 status: up
 code: 200
-responseTime: 206
-lastUpdated: 2026-11-28T04:32:52.927Z
+responseTime: 195
+lastUpdated: 2026-11-29T03:30:41.508Z
 startTime: 2024-05-16T03:49:48.261Z
 generator: Upptime <https://github.com/upptime/upptime>
